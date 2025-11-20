@@ -1,0 +1,1349 @@
+{
+  "movie": [
+    {
+      "id": "1",
+      "title": "TAY ANH GIỮ MỘT VÌ SAO (K)",
+      "poster": "https://res.cloudinary.com/dgjcvckru/image/upload/v1760816682/krrefttmpcycnd2nbtlj.webp",
+      "genre": "Hài",
+      "duration": 120,
+      "country": "Nhật Bản",
+      "language": "Tiếng Việt",
+      "rating": "K",
+      "rating_description": "Phim dành cho khán giả dưới 13 tuổi, xem cùng cha, mẹ hoặc người giám hộ.",
+      "director": "Kim Sung Hoon",
+      "actors": [
+        "Lee Kwang Soo",
+        "Hoàng Hà",
+        "Duy Khánh",
+        "Cù Thị Trà",
+        "Um Mun Suk",
+        "Lâm Thanh Mỹ"
+      ],
+      "release_date": "2025-10-08",
+      "status": "Đang chiếu",
+      "synopsis": "Siêu sao Kang Jun Woo 'Hoàng tử Châu Á' rơi vào tình cảnh 'mắc kẹt' tại Việt Nam sau một loạt sự cố dở khóc dở cười, nơi anh gặp Thảo – cô gái bán cà phê đầy đam mê, quyết tâm theo đuổi ước mơ của mình.",
+      "reviews": {
+        "average": 4,
+        "total": 120,
+        "comments": [
+          {
+            "id": 1,
+            "user": "Nguyễn Văn A",
+            "time": "05/10/2025 09:30",
+            "content": "Phim này trailer thấy hài quá, chắc chắn phải đi xem!"
+          },
+          {
+            "id": 2,
+            "user": "Trần Thị B",
+            "time": "04/10/2025 22:10",
+            "content": "Mình thích Lee Kwang Soo, chắc suất nào cũng phải đặt vé 😍"
+          },
+          {
+            "id": 1760818617109,
+            "userId": "1",
+            "user": "Quản Trị Viên",
+            "time": "03:16:57 19/10/2025",
+            "content": "1"
+          }
+        ],
+        "ratings": []
+      },
+      "price": 123450
+    },
+    {
+      "id": "2",
+      "title": "VỆ BINH DẢI NGÂN HÀ 4",
+      "poster": "https://res.cloudinary.com/dgjcvckru/image/upload/v1760811290/mbkjppa2809jdrb7uwlt.jpg",
+      "genre": "Hành động, Khoa học viễn tưởng",
+      "duration": 122,
+      "country": "Mỹ",
+      "language": "Tiếng Anh - Phụ đề Việt",
+      "rating": "C16",
+      "rating_description": "Phim không dành cho khán giả dưới 16 tuổi.",
+      "director": "James Gunn",
+      "actors": [
+        "Chris Pratt",
+        "Zoe Saldana",
+        "Dave Bautista",
+        "Karen Gillan"
+      ],
+      "release_date": "2025-10-19",
+      "status": "Sắp chiếu",
+      "synopsis": "Biệt đội Vệ Binh trở lại trong cuộc chiến mới để bảo vệ dải ngân hà khỏi mối đe dọa chưa từng có.",
+      "reviews": {
+        "average": 4.8,
+        "total": 340,
+        "comments": [
+          {
+            "id": 1,
+            "userId": "6d85",
+            "user": "Phạm Minh T",
+            "time": "12/10/2025 18:45",
+            "content": "Hóng quá, phần 4 chắc chắn sẽ bùng nổ!"
+          }
+        ]
+      },
+      "price": 130000
+    },
+    {
+      "id": "3",
+      "title": "MA TRẬN: TÁI SINH",
+      "poster": "https://res.cloudinary.com/dgjcvckru/image/upload/v1760811401/csishotvk76wlu11luc3.jpg",
+      "genre": "Hành động, Khoa học viễn tưởng",
+      "duration": 122,
+      "country": "Mỹ",
+      "language": "Tiếng Anh - Phụ đề Việt",
+      "rating": "C18",
+      "rating_description": "Phim không dành cho khán giả dưới 18 tuổi.",
+      "director": "Lana Wachowski",
+      "actors": [
+        "Keanu Reeves",
+        "Carrie-Anne Moss"
+      ],
+      "release_date": "2025-10-15",
+      "status": "Đang chiếu",
+      "synopsis": "Neo quay lại thế giới ảo đầy nguy hiểm của Ma Trận, nơi anh phải đối mặt với những kẻ thù mới và quá khứ bị lãng quên.",
+      "reviews": {
+        "average": 4,
+        "total": 1,
+        "comments": [
+          {
+            "id": 1,
+            "userId": "1",
+            "user": "Nguyễn Hữu D",
+            "time": "20/09/2025 20:00",
+            "content": "Phim nhiều twist, coi xong phải xem lại!"
+          },
+          {
+            "id": 1760816572557,
+            "userId": "1",
+            "user": "Quản Trị Viên",
+            "time": "02:42:52 19/10/2025",
+            "content": "1234"
+          }
+        ],
+        "ratings": [
+          {
+            "userId": "1",
+            "score": 4,
+            "timestamp": 1760937959180
+          }
+        ]
+      },
+      "price": 140000
+    },
+    {
+      "id": "4",
+      "title": "GIÓ VẪN THỔI",
+      "poster": "https://res.cloudinary.com/dgjcvckru/image/upload/v1760810869/rcefvmtgzfubs1qb6d1e.jpg",
+      "genre": "Hoạt Hình",
+      "duration": 127,
+      "country": "Nhật Bản",
+      "language": "",
+      "rating": "P",
+      "director": "Hayao Miyazaki",
+      "release_date": "2025-10-17",
+      "status": "Đang chiếu",
+      "synopsis": "Lấy bối cảnh Nhật Bản trong thời kỳ Taishō và Shōwa, The Wind Rises kể về Jirō Horikoshi – chàng trai mang ước mơ bay lượn giữa bầu trời, dù đôi mắt cận không cho phép. Trong những giấc mơ, anh được nhà thiết kế máy bay Caproni truyền cảm hứng, và ngoài đời, Jirō trở thành kỹ sư hàng không tài năng. Sau trận đại động đất Kantō, anh gặp Nahoko – cô gái dịu dàng và lạc quan. Tình yêu chớm nở giữa khung cảnh bình yên của Karuizawa, rồi kết trái bằng một cuộc hôn nhân đầy hy vọng. Nhưng bệnh lao phổi của Nahoko ngày cảng trở nặng ... Trong khi đất nước dấn sâu vào chiến tranh, Jirō lao vào thiết kế mẫu tiêm kích thử nghiệm với tất cả đam mê – giằng xé giữa lý tưởng bay cao và hiện thực cay nghiệt của thời đại.",
+      "actors": [],
+      "reviews": {
+        "average": 4,
+        "total": 2,
+        "comments": [
+          {
+            "id": 1760937898134,
+            "userId": "1",
+            "user": "Quản Trị Viên",
+            "time": "12:24:58 20/10/2025",
+            "content": "Chó Đạt"
+          },
+          {
+            "id": 1761251424022,
+            "userId": "2",
+            "user": "Nguyễn Thành Công",
+            "time": "03:30:24 24/10/2025",
+            "content": "helo"
+          }
+        ],
+        "ratings": [
+          {
+            "userId": "1",
+            "score": 4,
+            "timestamp": 1760937923807
+          },
+          {
+            "userId": "6d85",
+            "score": 4,
+            "timestamp": 1760811291000
+          }
+        ]
+      },
+      "price": 150000
+    },
+    {
+      "id": "5",
+      "title": "EE YOD: QUỶ ĂN TẠNG PHẦN 3",
+      "poster": "https://res.cloudinary.com/dgjcvckru/image/upload/v1760811682/b4gszedqgci8cutgxtil.jpg",
+      "genre": "Kinh Dị",
+      "duration": 104,
+      "country": "Hàn Quốc",
+      "language": "",
+      "rating": "C16",
+      "director": "Narit Yuvaboon",
+      "release_date": "2025-10-10",
+      "status": "Đang chiếu",
+      "synopsis": "Yak và gia đình phải đối mặt với nỗi kinh hoàng mới khi “Yee” – cô em út – đột ngột mất tích bí ẩn. Yak buộc phải cùng Yos, Yod và Papan lên đường đến “Bong Sa Noh Bian” – khu rừng ma ám – để cứu Yee trước khi những linh hồn tà ác một lần nữa bị đánh thức.",
+      "rating_description": "Phim không dành cho khán giả dưới 16 tuổi.",
+      "actors": [
+        "Nadech Kugimiya",
+        "Denise Jelilcha Kapaun",
+        "Mim Rattawadee Wongthong",
+        "Junior Kajbhunditt Jaidee",
+        "Friend Peerakrit Phacharaboonyakiat"
+      ],
+      "reviews": {
+        "average": 5,
+        "total": 1,
+        "comments": [
+          {
+            "id": 1,
+            "userId": "6d85",
+            "user": "Phạm Minh T",
+            "time": "12/10/2025 18:45",
+            "content": "Hóng quá, phần 4 chắc chắn sẽ bùng nổ!"
+          },
+          {
+            "id": 1761289127160,
+            "userId": "2",
+            "user": "Nguyễn Thành Công",
+            "time": "13:58:47 24/10/2025",
+            "content": "123"
+          }
+        ],
+        "ratings": [
+          {
+            "userId": "2",
+            "score": 5,
+            "timestamp": 1761289129418
+          }
+        ]
+      },
+      "price": 104000
+    },
+    {
+      "id": "6",
+      "title": "TỬ CHIẾN TRÊN KHÔNG",
+      "poster": "https://res.cloudinary.com/dgjcvckru/image/upload/v1760811850/hziuaqcqcuvt83lazxpp.jpg",
+      "genre": "Hành Động, Hồi hộp",
+      "duration": 118,
+      "country": "Việt Nam",
+      "language": "",
+      "rating": "C16",
+      "director": "Hàm Trần",
+      "release_date": "2025-09-19",
+      "status": "Đang chiếu",
+      "synopsis": "Tử Chiến Trên Không là phim điện ảnh hành động - kịch tính, được lấy cảm hứng từ vụ cướp máy bay có thật tại Việt Nam sau năm 1975. Đón xem hành động Việt Nam kịch tính nhất tháng 9 này!",
+      "rating_description": "Phim không dành cho khán giả dưới 16 tuổi.",
+      "actors": [
+        "Thái Hòa",
+        "Kaity Nguyễn",
+        "Thanh Sơn",
+        "Xuân Phúc",
+        "Võ Điền Gia Huy",
+        "Trần Ngọc Vàng",
+        "Ma Ran Đô",
+        "Lợi Trần",
+        "Trâm Anh",
+        "Xuân Văn",
+        "Bảo Định",
+        "Ray Nguyễn..."
+      ],
+      "reviews": {
+        "average": 4.8,
+        "total": 340,
+        "comments": [
+          {
+            "id": 1,
+            "userId": "6d85",
+            "user": "Phạm Minh T",
+            "time": "12/10/2025 18:45",
+            "content": "Hóng quá, phần 4 chắc chắn sẽ bùng nổ!"
+          }
+        ]
+      },
+      "price": 118000
+    },
+    {
+      "id": "451b",
+      "title": "CHỊ NGÃ EM NÂNG (T13)",
+      "poster": "https://res.cloudinary.com/dgjcvckru/image/upload/v1760907230/lr8luutwf53vjvcnpuro.webp",
+      "genre": "Drama",
+      "duration": 122,
+      "country": "Việt Nam",
+      "language": "",
+      "rating": "C13",
+      "director": "Vũ Thành Vinh",
+      "release_date": "2025-10-20",
+      "status": "Đang chiếu",
+      "synopsis": "Dự án điện ảnh Chị ngã em nâng dự kiến ra rạp vào tháng 10-2025. Bộ phim do đạo diễn Vũ Thành Vinh (phim Hai Muối) thực hiện, lấy cảm hứng từ câu chuyện của người vợ về tình chị em trong gia đình và phim đặt trong bối cảnh chính của ngành phẫu thuật thẩm mỹ.",
+      "actors": [
+        "Hoài Linh",
+        "Lê Khánh",
+        "Thuận Nguyễn",
+        "..."
+      ],
+      "price": 122000
+    },
+    {
+      "id": "812d",
+      "title": "XÀ THUẬT TIỂU TAM",
+      "poster": "https://res.cloudinary.com/dgjcvckru/image/upload/v1760911940/nlwcwcbtwry61w6pvd2v.webp",
+      "genre": "Kinh Dị",
+      "duration": 99,
+      "country": "Mỹ",
+      "language": "",
+      "rating": "P",
+      "director": "Bobby Prasetyo",
+      "release_date": "2025-10-20",
+      "status": "Sắp chiếu",
+      "synopsis": "Vita là một học sinh trung học đã mất đi cuộc sống hạnh phúc sau khi phát hiện ra cha mình, Edi, ngoại tình với một cô gái tên là Rini. Tuy nhiên, không dừng lại ở đó, cô ả tiểu tam Rini còn sử dụng ma thuật đen để cướp cha của Vita khỏi gia đình. Kể từ đó, nỗi kinh hoàng bí ẩn bắt đầu ám ảnh Vita và những người trong nhà. Những sự kiện kỳ lạ dần dần xuất hiện, từ những âm thanh bí ẩn, bầu không khí trong nhà trở nên khó chịu cho đến những thay đổi thái độ ngày càng vô lý của người cha. Dưới ảnh hưởng của ma thuật đen từ Rini, Edi thậm chí còn dần rời xa vợ và hai đứa con. Là con cả, Vita cố gắng duy trì sự toàn vẹn của gia đình.",
+      "actors": [
+        "Anodya Shula Neona Ayu",
+        "Marcella Zalianty",
+        "Fathir Muchtar"
+      ],
+      "price": 110000
+    },
+    {
+      "id": "dcca",
+      "title": "NHÀ MA XÓ (T16)",
+      "poster": "https://res.cloudinary.com/dgjcvckru/image/upload/v1760912081/scr251poavw4d22urmlr.webp",
+      "genre": "Gia đình, Kinh Dị",
+      "duration": 108,
+      "country": "Việt Nam",
+      "language": "",
+      "rating": "C16",
+      "director": "Trương Dũng",
+      "release_date": "2025-10-20",
+      "status": "Sắp chiếu",
+      "synopsis": "Nhà Ma Xó xoay quanh câu chuyện về bà Hiền, người phụ nữ một mình nuôi 3 người con sau tai nạn chồng qua đời. Mọi chuyện bắt đầu khi người con trai giữa trong một lần thả lưới bắt cá vớt được một cái khạp bằng sành, nắp đậy kín. Từ đó, những hiện tượng kỳ quái liên tiếp xảy ra trong gia đình.",
+      "actors": [],
+      "price": 108000
+    },
+    {
+      "id": "e18c",
+      "title": "NĂM CỦA ANH, NGÀY CỦA EM (T13)",
+      "poster": "https://res.cloudinary.com/dgjcvckru/image/upload/v1761284983/hijghgqifq7jkkowmvhy.webp",
+      "genre": "Tình Cảm, Thần Thoại",
+      "duration": 102,
+      "country": "Khác",
+      "language": "",
+      "rating": "C13",
+      "director": "Kung Siu Ping",
+      "release_date": "2025-10-30",
+      "status": "Sắp chiếu",
+      "synopsis": "Khi thế giới bị chia cắt thành 2 chiều không gian song song, tình yêu nảy nở giữa Hứa Quang Hán và Viên Lễ Lâm bị cuốn trôi theo hai nhịp sống khác biệt. Họ vẫn níu giữ sợi dây mong manh của định mệnh, cố tìm đến điểm giao nhau giữa hai thế giới để viết tiếp chuyện tình còn dang dở. Một bản tình ca lặng lẽ và day dứt, nơi Hứa Quang Hán nhẹ nhàng mang đến những nốt lặng bồi hồi, liệu tình yêu có đủ để vượt qua giới hạn của không gian và thời gian?",
+      "actors": [
+        "Hsu Kuang Han; Angela Yuen"
+      ],
+      "createdAt": "2025-10-24T05:49:43.614Z",
+      "price": 102000
+    },
+    {
+      "id": "8f66",
+      "title": "MỤC SƯ, THẦY ĐỒNG & CON QUỶ ÂM TRÌ (T18)",
+      "poster": "https://res.cloudinary.com/dgjcvckru/image/upload/v1761285393/tnxhpvkhfpc1jbezfh30.webp",
+      "genre": "Kinh dị",
+      "duration": 112,
+      "country": "Khác",
+      "language": "",
+      "rating": "C18",
+      "director": "",
+      "release_date": "2025-10-31",
+      "status": "Sắp chiếu",
+      "synopsis": "",
+      "actors": [],
+      "createdAt": "2025-10-24T05:56:33.035Z",
+      "price": 112000
+    },
+    {
+      "id": "0d7b",
+      "title": "Tình cảm",
+      "poster": "https://res.cloudinary.com/dgjcvckru/image/upload/v1761288048/ha97fxqzbpwxseodgzl3.webp",
+      "genre": "Kinh dị",
+      "duration": 120,
+      "country": "",
+      "language": "",
+      "rating": "C18",
+      "director": "",
+      "release_date": "2025-10-05",
+      "status": "Đang chiếu",
+      "synopsis": "",
+      "actors": [],
+      "createdAt": "2025-10-24T06:40:47.966Z",
+      "price": 120000
+    },
+    {
+      "id": "32c9",
+      "title": "ácasc",
+      "poster": "https://res.cloudinary.com/dgjcvckru/image/upload/v1761423143/zau4khsgmgb4lgaeuffl.jpg",
+      "genre": "cấc",
+      "duration": 124,
+      "country": "cấc",
+      "language": "",
+      "rating": "P",
+      "director": "vsdvs",
+      "release_date": "2025-10-20",
+      "status": "Đang chiếu",
+      "synopsis": "đvds",
+      "price": 123456,
+      "actors": [
+        "dvsdv"
+      ],
+      "createdAt": "2025-10-25T20:12:24.091Z"
+    },
+    {
+      "id": "a386",
+      "title": "Nhà ma xó",
+      "poster": "https://res.cloudinary.com/dgjcvckru/image/upload/v1761424012/tswkualtm7qj9osrfn07.webp",
+      "genre": "csac",
+      "duration": 123,
+      "country": "cấc",
+      "language": "",
+      "rating": "P",
+      "director": "âcsc",
+      "release_date": "2025-10-26",
+      "status": "Sắp chiếu",
+      "synopsis": "scasc",
+      "price": 123456,
+      "actors": [
+        "câcs"
+      ],
+      "createdAt": "2025-10-25T20:26:52.769Z"
+    },
+    {
+      "id": "b5ed",
+      "title": "Chó cưng đưng sợ",
+      "poster": "https://res.cloudinary.com/dgjcvckru/image/upload/v1761550055/gwzpntoe8oitnkhpcexq.webp",
+      "genre": "hành động",
+      "duration": 122,
+      "country": "mỹ",
+      "language": "",
+      "rating": "C13",
+      "director": "sca",
+      "release_date": "2025-10-26",
+      "status": "Đang chiếu",
+      "synopsis": "sácac",
+      "price": 123456,
+      "actors": [
+        "scacsa"
+      ],
+      "createdAt": "2025-10-27T07:27:34.980Z"
+    }
+  ],
+  "showtimes": [
+    {
+      "id": "SC001",
+      "movieId": "1",
+      "roomId": "R1",
+      "date": "2025-10-25",
+      "time": "18:30",
+      "price": 123450
+    },
+    {
+      "id": "SC006",
+      "movieId": "1",
+      "roomId": "R2",
+      "date": "2025-10-25",
+      "time": "20:45",
+      "price": 123450
+    },
+    {
+      "id": "SC007",
+      "movieId": "1",
+      "roomId": "R2",
+      "date": "2025-10-26",
+      "time": "14:00",
+      "price": 123450
+    },
+    {
+      "id": "SC008",
+      "movieId": "3",
+      "roomId": "R1",
+      "date": "2025-10-25",
+      "time": "22:00",
+      "price": 140000
+    },
+    {
+      "id": "3320",
+      "movieId": "2",
+      "roomId": "R1",
+      "date": "2025-10-30",
+      "time": "06:41",
+      "price": 130000
+    },
+    {
+      "id": "7503",
+      "movieId": "dcca",
+      "roomId": "R2",
+      "date": "2025-10-26",
+      "time": "06:45",
+      "price": 108000
+    },
+    {
+      "id": "05d9",
+      "movieId": "1",
+      "roomId": "R2",
+      "date": "2025-10-26",
+      "time": "06:45",
+      "price": 123450
+    },
+    {
+      "id": "dd90",
+      "movieId": "1",
+      "roomId": "R1",
+      "date": "2025-10-26",
+      "time": "06:52",
+      "price": 123450
+    },
+    {
+      "id": "73bc",
+      "movieId": "451b",
+      "roomId": "R1",
+      "date": "2025-10-26",
+      "time": "09:52",
+      "price": 122000
+    },
+    {
+      "id": "SC_R4_1",
+      "movieId": "5",
+      "roomId": "R4",
+      "date": "2025-10-26",
+      "time": "15:00",
+      "price": 104000
+    },
+    {
+      "id": "SC_R6_1",
+      "movieId": "4",
+      "roomId": "R6",
+      "date": "2025-10-26",
+      "time": "19:30",
+      "price": 150000
+    },
+    {
+      "id": "SC_R7_1",
+      "movieId": "3",
+      "roomId": "R7",
+      "date": "2025-10-27",
+      "time": "10:00",
+      "price": 140000
+    },
+    {
+      "id": "9506",
+      "movieId": "3",
+      "roomId": "R1",
+      "date": "2025-10-26",
+      "time": "00:32",
+      "price": 140000
+    },
+    {
+      "id": "29df",
+      "movieId": "3",
+      "roomId": "R1",
+      "date": "2025-10-26",
+      "time": "13:45",
+      "price": 140000
+    },
+    {
+      "id": "f23e",
+      "movieId": "2",
+      "roomId": "R2",
+      "date": "2025-10-27",
+      "time": "16:00",
+      "price": 130000
+    },
+    {
+      "id": "23ea",
+      "movieId": "1",
+      "roomId": "R3",
+      "date": "2025-10-27",
+      "time": "16:00",
+      "price": 123450
+    },
+    {
+      "id": "6ce8",
+      "movieId": "b5ed",
+      "roomId": "R1",
+      "date": "2025-10-28",
+      "time": "17:30",
+      "price": 123456
+    },
+    {
+      "id": "2dde",
+      "movieId": "1",
+      "roomId": "R1",
+      "date": "2025-11-08",
+      "time": "11:11",
+      "price": 123450
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "Quản Trị Viên",
+      "email": "admin@gmail.com",
+      "password": "123456",
+      "role": "admin",
+      "phone": "0987654321",
+      "avatarUrl": "https://res.cloudinary.com/dgjcvckru/image/upload/v1760823088/qxtkk6k7xnwl8wta1xyj.webp"
+    },
+    {
+      "id": "2",
+      "name": "Nguyễn Thành Công",
+      "email": "c@gmail.com",
+      "password": "123456",
+      "role": "user",
+      "status": "active",
+      "phone": "1234567890",
+      "avatarUrl": "https://res.cloudinary.com/dgjcvckru/image/upload/v1761428577/ukjvvvzmpyitjazb3npn.webp",
+      "dob": null
+    },
+    {
+      "id": "3",
+      "name": "Nguyễn Thành Công",
+      "email": "cc@gmail.com",
+      "password": "123456",
+      "role": "user",
+      "status": "blocked",
+      "phone": "1234567890",
+      "avatarUrl": "https://res.cloudinary.com/dgjcvckru/image/upload/v1760823152/ofq0wll8ewk5wifsp4ek.png"
+    },
+    {
+      "id": "4",
+      "name": "Nguyễn Thành Công",
+      "email": "ccc@gmail.com",
+      "password": "123456",
+      "role": "user",
+      "status": "active",
+      "phone": "1234567890",
+      "avatarUrl": "https://res.cloudinary.com/dgjcvckru/image/upload/v1760823152/ofq0wll8ewk5wifsp4ek.png"
+    },
+    {
+      "id": "5",
+      "name": "Nguyễn Thành Công",
+      "email": "cccc@gmail.com",
+      "password": "123456",
+      "role": "user",
+      "status": "active",
+      "phone": "1234567890",
+      "avatarUrl": "https://res.cloudinary.com/dgjcvckru/image/upload/v1760823152/ofq0wll8ewk5wifsp4ek.png"
+    },
+    {
+      "id": "6",
+      "name": "Nguyễn Thành Công",
+      "email": "ccccc@gmail.com",
+      "password": "123456",
+      "role": "user",
+      "status": "active",
+      "phone": "1234567890",
+      "avatarUrl": "https://res.cloudinary.com/dgjcvckru/image/upload/v1760823152/ofq0wll8ewk5wifsp4ek.png"
+    },
+    {
+      "id": "7",
+      "name": "Nguyễn Thành Công",
+      "email": "cccccbb@gmail.com",
+      "password": "123456",
+      "role": "user",
+      "status": "active",
+      "phone": "1234567890",
+      "avatarUrl": "https://res.cloudinary.com/dgjcvckru/image/upload/v1760823152/ofq0wll8ewk5wifsp4ek.png"
+    },
+    {
+      "id": "8",
+      "name": "Nguyễn Thành Công",
+      "email": "cccccc@gmail.com",
+      "password": "123456",
+      "role": "user",
+      "status": "active",
+      "phone": "1234567890",
+      "avatarUrl": "https://res.cloudinary.com/dgjcvckru/image/upload/v1760823152/ofq0wll8ewk5wifsp4ek.png"
+    },
+    {
+      "id": "9",
+      "name": "Nguyễn Thành Công",
+      "email": "ccccccccc@gmail.com",
+      "password": "123456",
+      "role": "user",
+      "status": "active",
+      "phone": "1234567890",
+      "avatarUrl": "https://res.cloudinary.com/dgjcvckru/image/upload/v1760823152/ofq0wll8ewk5wifsp4ek.png"
+    },
+    {
+      "id": "10",
+      "name": "Nguyễn Thành Công",
+      "email": "12ddvsvsdvdsv3@gmail.com",
+      "password": "123456",
+      "role": "user",
+      "status": "active",
+      "phone": "1234567890",
+      "avatarUrl": "https://res.cloudinary.com/dgjcvckru/image/upload/v1760823152/ofq0wll8ewk5wifsp4ek.png"
+    },
+    {
+      "id": "11",
+      "name": "Nguyễn Thành Công",
+      "email": "12dsvsdvs3@gmail.com",
+      "password": "123456",
+      "role": "user",
+      "status": "active",
+      "phone": "1234567890",
+      "avatarUrl": "https://res.cloudinary.com/dgjcvckru/image/upload/v1760823152/ofq0wll8ewk5wifsp4ek.png"
+    },
+    {
+      "id": "6cbb",
+      "name": "Công",
+      "email": "cong@gmail.com",
+      "password": "123456",
+      "role": "user",
+      "phone": "0987654321",
+      "avatarUrl": "https://res.cloudinary.com/dgjcvckru/image/upload/v1761251745/zj9yu6t7afub6usvqikj.webp",
+      "dob": "2025-10-15"
+    },
+    {
+      "id": "72ed",
+      "name": "Công",
+      "email": "kong@gmail.com",
+      "password": "12345678",
+      "role": "user",
+      "status": "active",
+      "phone": "0987676722",
+      "dob": "1998-02-10",
+      "createdAt": "2025-10-25T20:32:35.030Z",
+      "avatarUrl": "https://res.cloudinary.com/dgjcvckru/image/upload/v1761424384/mwirqxbte70m38lplm6g.webp"
+    },
+    {
+      "id": "0f52",
+      "name": "thu",
+      "email": "thu@gmail.com",
+      "password": "1234567",
+      "role": "user",
+      "status": "active",
+      "phone": "0987234523",
+      "dob": "2004-03-26",
+      "createdAt": "2025-10-26T10:07:56.275Z",
+      "avatarUrl": "https://res.cloudinary.com/dgjcvckru/image/upload/v1761473478/fwn57hcm8x9jiuxb8qdd.jpg"
+    }
+  ],
+  "bills": [
+    {
+      "id": "DH001",
+      "userId": "6d85",
+      "customerName": "Nguyễn Văn A",
+      "createDate": "2025-10-02",
+      "totalAmount": 1200000,
+      "status": "Đã thanh toán"
+    },
+    {
+      "id": "DH002",
+      "userId": "1",
+      "customerName": "Trần Thị B",
+      "createDate": "2025-10-02",
+      "totalAmount": 2500000,
+      "status": "Chờ xử lý"
+    },
+    {
+      "id": "DH1761244827445",
+      "userId": "2",
+      "customerName": "Nguyễn Thành Công",
+      "createDate": "2025-10-23",
+      "totalAmount": 123450,
+      "status": "Đã thanh toán",
+      "bookingDetails": {
+        "movieId": "1",
+        "movieTitle": "TAY ANH GIỮ MỘT VÌ SAO (K)",
+        "showtimeId": "SC001",
+        "date": "2025-10-25",
+        "time": "18:30",
+        "roomName": "Phòng 1",
+        "pricePerSeat": 123450,
+        "quantity": 1
+      }
+    },
+    {
+      "id": "DH1761245781231",
+      "userId": "2",
+      "customerName": "Nguyễn Thành Công",
+      "createDate": "2025-10-23",
+      "totalAmount": 246900,
+      "status": "Đã thanh toán",
+      "bookingDetails": {
+        "movieId": "1",
+        "movieTitle": "TAY ANH GIỮ MỘT VÌ SAO (K)",
+        "cinemaName": "CGV Vincom Bà Triệu",
+        "showtimeId": "SC001",
+        "date": "2025-10-25",
+        "time": "18:30",
+        "roomName": "Phòng 1",
+        "pricePerSeat": 123450,
+        "seats": [
+          "H4",
+          "H5"
+        ],
+        "quantity": 2
+      }
+    },
+    {
+      "id": "DH1761245796059",
+      "userId": "2",
+      "customerName": "Nguyễn Thành Công",
+      "createDate": "2025-10-23",
+      "totalAmount": 246900,
+      "status": "Đã thanh toán",
+      "bookingDetails": {
+        "movieId": "1",
+        "movieTitle": "TAY ANH GIỮ MỘT VÌ SAO (K)",
+        "cinemaName": "CGV Vincom Bà Triệu",
+        "showtimeId": "SC001",
+        "date": "2025-10-25",
+        "time": "18:30",
+        "roomName": "Phòng 1",
+        "pricePerSeat": 123450,
+        "seats": [
+          "A3",
+          "A4"
+        ],
+        "quantity": 2
+      }
+    },
+    {
+      "id": "DH1761245847478",
+      "userId": "2",
+      "customerName": "Nguyễn Thành Công",
+      "createDate": "2025-10-23",
+      "totalAmount": 246900,
+      "status": "Đã thanh toán",
+      "bookingDetails": {
+        "movieId": "1",
+        "movieTitle": "TAY ANH GIỮ MỘT VÌ SAO (K)",
+        "cinemaName": "CGV Vincom Bà Triệu",
+        "showtimeId": "SC001",
+        "date": "2025-10-25",
+        "time": "18:30",
+        "roomName": "Phòng 1",
+        "pricePerSeat": 123450,
+        "seats": [
+          "H2",
+          "H3"
+        ],
+        "quantity": 2
+      }
+    },
+    {
+      "id": "DH1761249956144",
+      "userId": "1",
+      "customerName": "Quản Trị Viên",
+      "createDate": "2025-10-23",
+      "totalAmount": 108000,
+      "status": "Đã thanh toán",
+      "bookingDetails": {
+        "movieTitle": "NHÀ MA XÓ (T16)",
+        "cinemaName": "CGV Vincom Bà Triệu",
+        "showtimeId": "7503",
+        "date": "2025-10-24",
+        "time": "06:45",
+        "roomName": "Phòng 2",
+        "pricePerSeat": 108000,
+        "seats": [
+          "H2"
+        ],
+        "quantity": 1,
+        "totalAmount": 108000
+      }
+    },
+    {
+      "id": "DH1761250076195",
+      "userId": "1",
+      "customerName": "Quản Trị Viên",
+      "createDate": "2025-10-23",
+      "totalAmount": 140000,
+      "status": "Đã thanh toán",
+      "bookingDetails": {
+        "movieTitle": "MA TRẬN: TÁI SINH",
+        "cinemaName": "CGV Vincom Bà Triệu",
+        "showtimeId": "SC008",
+        "date": "2025-10-25",
+        "time": "22:00",
+        "roomName": "Phòng 1",
+        "pricePerSeat": 140000,
+        "seats": [
+          "A1"
+        ],
+        "quantity": 1,
+        "totalAmount": 140000
+      }
+    },
+    {
+      "id": "DH1761250409816",
+      "userId": "1",
+      "customerName": "Quản Trị Viên",
+      "createDate": "2025-10-23",
+      "totalAmount": 123450,
+      "status": "Đã thanh toán",
+      "bookingDetails": {
+        "movieTitle": "TAY ANH GIỮ MỘT VÌ SAO (K)",
+        "cinemaName": "CGV Vincom Bà Triệu",
+        "showtimeId": "05d9",
+        "date": "2025-10-24",
+        "time": "06:45",
+        "roomName": "Phòng 2",
+        "pricePerSeat": 123450,
+        "seats": [
+          "D3"
+        ],
+        "quantity": 1,
+        "totalAmount": 123450
+      }
+    },
+    {
+      "id": "DH1761250960184",
+      "userId": "2",
+      "customerName": "Nguyễn Thành Công",
+      "createDate": "2025-10-23",
+      "totalAmount": 123450,
+      "status": "Đã thanh toán",
+      "bookingDetails": {
+        "movieTitle": "TAY ANH GIỮ MỘT VÌ SAO (K)",
+        "cinemaName": "CGV Vincom Bà Triệu",
+        "showtimeId": "05d9",
+        "date": "2025-10-24",
+        "time": "06:45",
+        "roomName": "Phòng 2",
+        "pricePerSeat": 123450,
+        "seats": [
+          "A1"
+        ],
+        "quantity": 1,
+        "totalAmount": 123450
+      }
+    },
+    {
+      "id": "DH1761288940765",
+      "userId": "2",
+      "customerName": "Nguyễn Thành Công",
+      "createDate": "2025-10-24",
+      "totalAmount": 246900,
+      "status": "Đã thanh toán",
+      "bookingDetails": {
+        "movieId": "1",
+        "movieTitle": "TAY ANH GIỮ MỘT VÌ SAO (K)",
+        "cinemaName": "CGV Vincom Bà Triệu",
+        "showtimeId": "SC001",
+        "date": "2025-10-25",
+        "time": "18:30",
+        "roomName": "Phòng 1",
+        "pricePerSeat": 123450,
+        "seats": [
+          "H10",
+          "H9"
+        ],
+        "quantity": 2,
+        "totalAmount": 246900
+      }
+    },
+    {
+      "id": "DH1761288960921",
+      "userId": "2",
+      "customerName": "Nguyễn Thành Công",
+      "createDate": "2025-10-24",
+      "totalAmount": 246900,
+      "status": "Đã thanh toán",
+      "bookingDetails": {
+        "movieId": "1",
+        "movieTitle": "TAY ANH GIỮ MỘT VÌ SAO (K)",
+        "cinemaName": "CGV Vincom Bà Triệu",
+        "showtimeId": "SC001",
+        "date": "2025-10-25",
+        "time": "18:30",
+        "roomName": "Phòng 1",
+        "pricePerSeat": 123450,
+        "seats": [
+          "H10",
+          "H9"
+        ],
+        "quantity": 2,
+        "totalAmount": 246900
+      }
+    },
+    {
+      "id": "DH1761293144670",
+      "userId": "2",
+      "customerName": "Nguyễn Thành Công",
+      "createDate": "2025-10-24",
+      "totalAmount": 246900,
+      "status": "Đã thanh toán",
+      "bookingDetails": {
+        "movieId": "1",
+        "movieTitle": "TAY ANH GIỮ MỘT VÌ SAO (K)",
+        "cinemaName": "CGV Vincom Bà Triệu",
+        "showtimeId": "SC001",
+        "date": "2025-10-25",
+        "time": "18:30",
+        "roomName": "Phòng 1",
+        "pricePerSeat": 123450,
+        "seats": [
+          "H7",
+          "H8"
+        ],
+        "quantity": 2,
+        "totalAmount": 246900
+      }
+    },
+    {
+      "id": "DH1761293986181",
+      "userId": "2",
+      "customerName": "Nguyễn Thành Công",
+      "createDate": "2025-10-24",
+      "totalAmount": 123450,
+      "status": "Đã thanh toán",
+      "bookingDetails": {
+        "movieId": "1",
+        "movieTitle": "TAY ANH GIỮ MỘT VÌ SAO (K)",
+        "cinemaName": "CGV Vincom Bà Triệu",
+        "showtimeId": "SC001",
+        "date": "2025-10-25",
+        "time": "18:30",
+        "roomName": "Phòng 1",
+        "pricePerSeat": 123450,
+        "seats": [
+          "H6"
+        ],
+        "quantity": 1,
+        "totalAmount": 123450
+      }
+    },
+    {
+      "id": "DH1761424410433",
+      "userId": "72ed",
+      "customerName": "Công",
+      "createDate": "2025-10-25",
+      "totalAmount": 150000,
+      "status": "Đã thanh toán",
+      "bookingDetails": {
+        "movieTitle": "GIÓ VẪN THỔI",
+        "cinemaName": "BHD Star Vincom Phạm Ngọc Thạch",
+        "showtimeId": "SC_R6_1",
+        "date": "2025-10-26",
+        "time": "19:30",
+        "roomName": "Phòng 6 (IMAX)",
+        "pricePerSeat": 150000,
+        "seats": [
+          "A1"
+        ],
+        "quantity": 1,
+        "totalAmount": 150000
+      }
+    },
+    {
+      "id": "DH1761427940793",
+      "userId": "2",
+      "customerName": "Nguyễn Thành Công",
+      "createDate": "2025-10-25",
+      "totalAmount": 123450,
+      "status": "Đã thanh toán",
+      "bookingDetails": {
+        "movieTitle": "TAY ANH GIỮ MỘT VÌ SAO (K)",
+        "cinemaName": "CGV Vincom Bà Triệu",
+        "showtimeId": "05d9",
+        "date": "2025-10-26",
+        "time": "06:45",
+        "roomName": "Phòng 2",
+        "pricePerSeat": 123450,
+        "seats": [
+          "H10"
+        ],
+        "quantity": 1,
+        "totalAmount": 123450
+      }
+    },
+    {
+      "id": "DH1761428295442",
+      "userId": "2",
+      "customerName": "Nguyễn Thành Công",
+      "createDate": "2025-10-25",
+      "totalAmount": 150000,
+      "status": "Đã thanh toán",
+      "bookingDetails": {
+        "movieTitle": "GIÓ VẪN THỔI",
+        "cinemaName": "BHD Star Vincom Phạm Ngọc Thạch",
+        "showtimeId": "SC_R6_1",
+        "date": "2025-10-26",
+        "time": "19:30",
+        "roomName": "Phòng 6 (IMAX)",
+        "pricePerSeat": 150000,
+        "seats": [
+          "A2"
+        ],
+        "quantity": 1,
+        "totalAmount": 150000
+      }
+    },
+    {
+      "id": "DH1761428535654",
+      "userId": "2",
+      "customerName": "Nguyễn Thành Công",
+      "createDate": "2025-10-25",
+      "totalAmount": 123450,
+      "status": "Đã thanh toán",
+      "bookingDetails": {
+        "movieTitle": "TAY ANH GIỮ MỘT VÌ SAO (K)",
+        "cinemaName": "CGV Vincom Bà Triệu",
+        "showtimeId": "05d9",
+        "date": "2025-10-26",
+        "time": "06:45",
+        "roomName": "Phòng 2",
+        "pricePerSeat": 123450,
+        "seats": [
+          "A2"
+        ],
+        "quantity": 1,
+        "totalAmount": 123450
+      }
+    },
+    {
+      "id": "DH1761474652694",
+      "userId": "0f52",
+      "customerName": "thu",
+      "createDate": "2025-10-26",
+      "totalAmount": 150000,
+      "status": "Đã thanh toán",
+      "bookingDetails": {
+        "movieTitle": "GIÓ VẪN THỔI",
+        "cinemaName": "BHD Star Vincom Phạm Ngọc Thạch",
+        "showtimeId": "SC_R6_1",
+        "date": "2025-10-26",
+        "time": "19:30",
+        "roomName": "Phòng 6 (IMAX)",
+        "pricePerSeat": 150000,
+        "seats": [
+          "A3"
+        ],
+        "quantity": 1,
+        "totalAmount": 150000
+      }
+    },
+    {
+      "id": "DH1761474945072",
+      "userId": "0f52",
+      "customerName": "thu",
+      "createDate": "2025-10-26",
+      "totalAmount": 140000,
+      "status": "Đã thanh toán",
+      "bookingDetails": {
+        "movieTitle": "MA TRẬN: TÁI SINH",
+        "cinemaName": "BHD Star Vincom Phạm Ngọc Thạch",
+        "showtimeId": "SC_R7_1",
+        "date": "2025-10-27",
+        "time": "10:00",
+        "roomName": "Phòng 7",
+        "pricePerSeat": 140000,
+        "seats": [
+          "H10"
+        ],
+        "quantity": 1,
+        "totalAmount": 140000
+      }
+    },
+    {
+      "id": "DH1761549799088",
+      "userId": "2",
+      "customerName": "Nguyễn Thành Công",
+      "createDate": "2025-10-27",
+      "totalAmount": 130000,
+      "status": "Đã thanh toán",
+      "bookingDetails": {
+        "movieTitle": "VỆ BINH DẢI NGÂN HÀ 4",
+        "cinemaName": "CGV Vincom Bà Triệu",
+        "showtimeId": "f23e",
+        "date": "2025-10-27",
+        "time": "16:00",
+        "roomName": "Phòng 2",
+        "pricePerSeat": 130000,
+        "seats": [
+          "A1"
+        ],
+        "quantity": 1,
+        "totalAmount": 130000
+      }
+    },
+    {
+      "id": "DH1761550185063",
+      "userId": "2",
+      "customerName": "Nguyễn Thành Công",
+      "createDate": "2025-10-27",
+      "totalAmount": 123456,
+      "status": "Đã thanh toán",
+      "bookingDetails": {
+        "movieTitle": "Chó cưng đưng sợ",
+        "cinemaName": "CGV Vincom Bà Triệu",
+        "showtimeId": "6ce8",
+        "date": "2025-10-28",
+        "time": "17:30",
+        "roomName": "Phòng 1",
+        "pricePerSeat": 123456,
+        "seats": [
+          "A1"
+        ],
+        "quantity": 1,
+        "totalAmount": 123456
+      }
+    }
+  ],
+  "seats": [
+    {
+      "showtimeId": "SC001",
+      "reservedSeats": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "C5",
+        "F10",
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6",
+        "H7",
+        "H8",
+        "H9",
+        "H10"
+      ],
+      "id": "bc24"
+    },
+    {
+      "showtimeId": "SC008",
+      "reservedSeats": [
+        "A1",
+        "B3",
+        "B4",
+        "B5",
+        "G7"
+      ],
+      "id": "b3fe"
+    },
+    {
+      "showtimeId": "7503",
+      "reservedSeats": [
+        "H2"
+      ],
+      "id": "6492"
+    },
+    {
+      "showtimeId": "05d9",
+      "reservedSeats": [
+        "A1",
+        "A2",
+        "D3",
+        "H10"
+      ],
+      "id": "2667"
+    },
+    {
+      "id": "e639",
+      "showtimeId": "SC_R6_1",
+      "reservedSeats": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    {
+      "id": "453a",
+      "showtimeId": "SC_R7_1",
+      "reservedSeats": [
+        "H10"
+      ]
+    },
+    {
+      "id": "f43a",
+      "showtimeId": "f23e",
+      "reservedSeats": [
+        "A1"
+      ]
+    },
+    {
+      "id": "fe90",
+      "showtimeId": "6ce8",
+      "reservedSeats": [
+        "A1"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "id": "R1",
+      "name": "Phòng 1",
+      "cinemaId": 1
+    },
+    {
+      "id": "R2",
+      "name": "Phòng 2",
+      "cinemaId": 1
+    },
+    {
+      "id": "R3",
+      "name": "Phòng 3",
+      "cinemaId": 2
+    },
+    {
+      "id": "R4",
+      "name": "Phòng 4 (VIP)",
+      "cinemaId": 2
+    },
+    {
+      "id": "R5",
+      "name": "Phòng 5",
+      "cinemaId": 2
+    },
+    {
+      "id": "R6",
+      "name": "Phòng 6 (IMAX)",
+      "cinemaId": 3
+    },
+    {
+      "id": "R7",
+      "name": "Phòng 7",
+      "cinemaId": 3
+    },
+    {
+      "id": "2a26",
+      "name": "Phòng 1",
+      "cinemaId": 2
+    },
+    {
+      "id": "c3c1",
+      "name": "Phòng1",
+      "cinemaId": 1
+    }
+  ],
+  "cinemas": [
+    {
+      "id": 1,
+      "name": "CGV Vincom Bà Triệu",
+      "location": "Tầng 6, Vincom Center, 191 Bà Triệu, Hai Bà Trưng, Hà Nội",
+      "description": "Cụm rạp tiêu chuẩn quốc tế của CGV tại vị trí trung tâm."
+    },
+    {
+      "id": 2,
+      "name": "Lotte Cinema Landmark 72",
+      "location": "Tầng 5, Keangnam Hanoi Landmark Tower, E6, Cầu Giấy, Hà Nội",
+      "description": "Rạp chiếu phim Lotte với công nghệ hiện đại."
+    },
+    {
+      "id": 3,
+      "name": "BHD Star Vincom Phạm Ngọc Thạch",
+      "location": "Tầng 8, Vincom Center, 2 P.Phạm Ngọc Thạch, Trung Tự, Đống Đa, Hà Nội",
+      "description": "Trải nghiệm điện ảnh BHD Star tại Vincom Phạm Ngọc Thạch."
+    }
+  ]
+}

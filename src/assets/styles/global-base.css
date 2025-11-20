@@ -1,0 +1,26 @@
+
+body {
+    background: radial-gradient(circle, #444444, #222222, #000000);
+    color: white;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: #222;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #555;
+    border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #888;
+}
+
